@@ -1,0 +1,1 @@
+{"FileVersion":3,"EngineAssociation":"5.9","Category":"Games","Description":"Stack – UE lab 2","Modules":[{"Name":"StackGame","Type":"Runtime","LoadingPhase":"Default"}],"Plugins":[{"Name":"AndroidFileServer","Enabled":false}]}

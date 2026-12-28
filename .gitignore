@@ -1,0 +1,14 @@
+# Unreal generated files
+/Binaries/
+/Intermediate/
+/Saved/
+/DerivedDataCache/
+/Build/
+/.vs/
+*.sln
+*.suo
+*.user
+*.pdb
+*.exe
+*.dll
+*.zip
